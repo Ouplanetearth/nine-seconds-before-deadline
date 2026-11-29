@@ -1,16 +1,16 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 function main() {
   const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-  const repoRoot = process.cwd();
-  const postJsonPath = path.join(repoRoot, 'POST.json');
+  const postJsonPath = fileURLToPath(new URL('./POST.json', import.meta.url));
 
-  console.log(`Validating and copying POST.json to ${outputDir}...`);
+  console.log(`Validating and writing POST.json to ${outputDir}...`);
 
   try {
     if (!fs.existsSync(postJsonPath)) {
-      console.error('Error: POST.json not found at repo root');
+      console.error('Error: POST.json not found');
       process.exit(1);
     }
 
@@ -31,8 +31,8 @@ function main() {
     console.log(`Validated URL: ${data.url}`);
 
     fs.mkdirSync(outputDir, { recursive: true });
-    fs.copyFileSync(postJsonPath, path.join(outputDir, 'POST.json'));
-    console.log('Successfully copied POST.json to output directory');
+    fs.writeFileSync(path.join(outputDir, 'POST.json'), rawContent, 'utf8');
+    console.log('Successfully written POST.json to output directory');
   } catch (err) {
     console.error('Failed execution:', err);
     process.exit(1);
