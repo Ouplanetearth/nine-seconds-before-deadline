@@ -1,7 +1,7 @@
-# Nine Seconds Before The Deadline
+# Nine Seconds to Lock
 
-![Bounty](https://make.fun/badge/bounty/post-x-nine-seconds-before-the-20261129-0600.svg)
-![Repo](https://make.fun/badge/repo/Ouplanetearth/nine-seconds-before-deadline.svg)
-![Status](https://make.fun/badge/status/post-x-nine-seconds-before-the-20261129-0600.svg)
+[![make.fun - post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/Ouplanetearth/nine-seconds-before-deadline/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/Ouplanetearth/nine-seconds-before-deadline/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
 
-Entry for make.fun bounty **post-x-nine-seconds-before-the-20261129-0600**.
+Entry for https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600
